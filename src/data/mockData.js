@@ -1,0 +1,238 @@
+﻿// =========================================================
+// LodgeFlow Grand Hotel – Complete Mock Data
+// =========================================================
+
+export const hotelInfo = {
+  name: "LodgeFlow Grand Hotel",
+  tagline: "Where Luxury Meets Comfort",
+  description: "A sanctuary of elegance in the heart of Pune. Experience world-class hospitality, Michelin-inspired cuisine, and the finest spa in Maharashtra.",
+  rating: 4.9,
+  reviewCount: 2847,
+  address: "123, MG Road, Koregaon Park, Pune, Maharashtra – 411001",
+  phone: "+91 20 6712 3456",
+  email: "reservations@lodgeflow.com",
+  checkIn: "2:00 PM",
+  checkOut: "12:00 PM",
+  awards: ["Best Luxury Hotel – Times Travel 2024", "TripAdvisor Travellers Choice 2024", "Condé Nast Traveller – Top 10 India", "Forbes Travel Guide Star"],
+  socialMedia: { instagram: "#", facebook: "#", twitter: "#", youtube: "#" },
+};
+
+export const rooms = [
+  {
+    id: "R001", slug: "superior-deluxe",
+    name: "Superior Deluxe Room", type: "Deluxe",
+    size: 45, floor: 3,
+    capacity: { adults: 2, children: 1 },
+    price: 8500, originalPrice: 11000,
+    status: "Available",
+    shortDesc: "Elegant comfort with panoramic city views and premium furnishings.",
+    description: "Our Superior Deluxe Rooms are designed for the discerning traveler who appreciates refined luxury. Featuring floor-to-ceiling windows, a king-size bed with Egyptian cotton linens, and a dedicated seating area.",
+    amenities: ["King Bed", "City View", "Free WiFi", "AC", "Mini Bar", "Smart TV", "In-room Safe", "Hair Dryer", "Bathrobe & Slippers"],
+    highlights: ["City panoramic view", "24-hour room service", "Nespresso machine"],
+    images: [
+      "https://images.unsplash.com/photo-1631049307264-da0ec9d70304?w=800&q=80",
+      "https://images.unsplash.com/photo-1618773928121-c32242e63f39?w=800&q=80",
+      "https://images.unsplash.com/photo-1560185007-cde436f6a4d0?w=800&q=80",
+    ],
+    rating: 4.8, reviews: 312,
+    badge: "Best Value",
+  },
+  {
+    id: "R002", slug: "grand-suite",
+    name: "Grand Suite", type: "Suite",
+    size: 90, floor: 8,
+    capacity: { adults: 2, children: 2 },
+    price: 18500, originalPrice: 24000,
+    status: "Available",
+    shortDesc: "Lavish suite with a private balcony, jacuzzi, and personalised butler service.",
+    description: "The Grand Suite epitomises luxury living. Spread across 90 square metres, it features a separate living room, master bedroom with jacuzzi, private balcony overlooking the city, and a dedicated butler available around the clock.",
+    amenities: ["King Bed", "Private Balcony", "Jacuzzi", "Butler Service", "Living Room", "Dining Area", "Smart TV (65'')", "Walk-in Wardrobe", "Free WiFi", "Mini Bar", "Nespresso Machine", "In-room Safe"],
+    highlights: ["Private jacuzzi", "Dedicated butler", "City skyline balcony"],
+    images: [
+      "https://images.unsplash.com/photo-1582719478250-c89cae4dc85b?w=800&q=80",
+      "https://images.unsplash.com/photo-1590490360182-c33d57733427?w=800&q=80",
+      "https://images.unsplash.com/photo-1611892440504-42a792e24d32?w=800&q=80",
+    ],
+    rating: 4.9, reviews: 178,
+    badge: "Most Popular",
+  },
+  {
+    id: "R003", slug: "executive-king",
+    name: "Executive King Room", type: "Executive",
+    size: 58, floor: 6,
+    capacity: { adults: 2, children: 1 },
+    price: 12500, originalPrice: 15500,
+    status: "Available",
+    shortDesc: "Business-class comfort with dedicated workspace and express services.",
+    description: "Ideal for business travellers, the Executive King Room offers a spacious work desk, high-speed fibre internet, access to our Executive Lounge, and dedicated check-in/check-out.",
+    amenities: ["King Bed", "Executive Lounge Access", "Work Desk", "Fibre WiFi", "AC", "Mini Bar", "Smart TV", "Coffee Machine", "Ironing Board", "In-room Safe"],
+    highlights: ["Executive Lounge access", "Late checkout option", "Priority concierge"],
+    images: [
+      "https://images.unsplash.com/photo-1566195992011-5f6b21e539aa?w=800&q=80",
+      "https://images.unsplash.com/photo-1549294413-26f195200c16?w=800&q=80",
+      "https://images.unsplash.com/photo-1596394516093-501ba68a0ba6?w=800&q=80",
+    ],
+    rating: 4.7, reviews: 245,
+    badge: "Business Fav",
+  },
+  {
+    id: "R004", slug: "presidential-suite",
+    name: "Presidential Suite", type: "Suite",
+    size: 160, floor: 12,
+    capacity: { adults: 4, children: 2 },
+    price: 45000, originalPrice: 60000,
+    status: "Available",
+    shortDesc: "The pinnacle of luxury — a full-floor retreat with 360° panoramic views.",
+    description: "Our crown jewel. The Presidential Suite occupies an entire floor and features three bedrooms, two bathrooms with jacuzzis, a grand dining room, private kitchen, dedicated staff, and a 360° wraparound terrace with unmatched views.",
+    amenities: ["3 Bedrooms", "2 Jacuzzis", "Wraparound Terrace", "Private Kitchen", "Dining Room", "Dedicated Staff", "Smart Home Controls", "Home Theatre", "Piano Room", "Wine Cellar", "24/7 Butler"],
+    highlights: ["Full-floor private retreat", "360° panoramic terrace", "Dedicated personal chef"],
+    images: [
+      "https://images.unsplash.com/photo-1578683010236-d716f9a3f461?w=800&q=80",
+      "https://images.unsplash.com/photo-1631049552057-403cdb8f0658?w=800&q=80",
+      "https://images.unsplash.com/photo-1520250497591-112f2f40a3f4?w=800&q=80",
+    ],
+    rating: 5.0, reviews: 89,
+    badge: "Ultra Luxury",
+  },
+  {
+    id: "R005", slug: "garden-villa",
+    name: "Garden Pool Villa", type: "Villa",
+    size: 210, floor: 1,
+    capacity: { adults: 4, children: 2 },
+    price: 35000, originalPrice: 45000,
+    status: "Available",
+    shortDesc: "Your own private villa with plunge pool, lush garden and total privacy.",
+    description: "Escape to paradise in your private Garden Pool Villa. Each villa features a private plunge pool, lush tropical garden, outdoor shower, and a grand open-plan living and dining area — the perfect choice for honeymoons and special occasions.",
+    amenities: ["Private Plunge Pool", "Tropical Garden", "Outdoor Shower", "King Bed", "Open Living Area", "Private Bar", "Sunloungers", "Smart TV", "Free WiFi", "Kitchenette", "Butler Service"],
+    highlights: ["Private plunge pool", "Tropical garden setting", "Ideal for honeymoons"],
+    images: [
+      "https://images.unsplash.com/photo-1584132967334-10e028bd69f7?w=800&q=80",
+      "https://images.unsplash.com/photo-1573052905904-34ad8c27f0cc?w=800&q=80",
+      "https://images.unsplash.com/photo-1510798831971-661eb04b3739?w=800&q=80",
+    ],
+    rating: 4.9, reviews: 134,
+    badge: "Honeymoon Pick",
+  },
+  {
+    id: "R006", slug: "twin-deluxe",
+    name: "Twin Deluxe Room", type: "Deluxe",
+    size: 42, floor: 4,
+    capacity: { adults: 2, children: 1 },
+    price: 7500, originalPrice: 9500,
+    status: "Available",
+    shortDesc: "Two queen beds, perfect for friends or family with stylish modern décor.",
+    description: "The Twin Deluxe Room is designed for guests travelling in pairs or small families. Two plush queen beds, a modern bathroom, and city views make this room a comfortable and stylish choice.",
+    amenities: ["2 Queen Beds", "City View", "Free WiFi", "AC", "Smart TV", "Mini Fridge", "Hair Dryer", "In-room Safe", "Bathrobe"],
+    highlights: ["2 queen beds", "Family-friendly setup", "City view"],
+    images: [
+      "https://images.unsplash.com/photo-1591088398332-8a7791972843?w=800&q=80",
+      "https://images.unsplash.com/photo-1586105251261-72a756497a11?w=800&q=80",
+      "https://images.unsplash.com/photo-1595576508898-0ad5c879a061?w=800&q=80",
+    ],
+    rating: 4.6, reviews: 421,
+    badge: "",
+  },
+  {
+    id: "R007", slug: "penthouse",
+    name: "Sky Penthouse", type: "Penthouse",
+    size: 280, floor: 14,
+    capacity: { adults: 6, children: 2 },
+    price: 75000, originalPrice: 95000,
+    status: "Available",
+    shortDesc: "A private sky mansion with a rooftop infinity pool and Michelin-level chef.",
+    description: "The Sky Penthouse is unparalleled. Spanning the entire top floor, it features an exclusive rooftop infinity pool, a private dining terrace, four bedrooms, a home theatre, gym, and a resident Michelin-level chef. Ideal for elite private gatherings.",
+    amenities: ["Rooftop Infinity Pool", "Private Dining Terrace", "4 Bedrooms", "Home Theatre", "Private Gym", "Resident Chef", "Wine Cellar", "Helipad Access", "Smart Home System", "24/7 Concierge"],
+    highlights: ["Rooftop infinity pool", "Private chef", "Helipad access"],
+    images: [
+      "https://images.unsplash.com/photo-1548871813-2b823f65bcad?w=800&q=80",
+      "https://images.unsplash.com/photo-1507652313519-d4e9174996dd?w=800&q=80",
+      "https://images.unsplash.com/photo-1615460549969-36fa19521a4f?w=800&q=80",
+    ],
+    rating: 5.0, reviews: 42,
+    badge: "Exclusive",
+  },
+  {
+    id: "R008", slug: "honeymoon-suite",
+    name: "Honeymoon Suite", type: "Suite",
+    size: 75, floor: 9,
+    capacity: { adults: 2, children: 0 },
+    price: 22000, originalPrice: 28000,
+    status: "Available",
+    shortDesc: "Crafted for romance — rose petal turndown, champagne, and a heart-shaped jacuzzi.",
+    description: "Every detail of our Honeymoon Suite is curated for romance. Enjoy a heart-shaped jacuzzi, daily rose petal turndown service, a welcome bottle of champagne, and a private balcony with sunset views.",
+    amenities: ["Heart Jacuzzi", "Private Balcony", "Rose Petal Service", "Champagne Welcome", "King Bed", "Fireplace", "Smart TV", "Premium Toiletries", "Couple Spa Package"],
+    highlights: ["Romantic rose petal service", "Heart-shaped jacuzzi", "Complimentary couple spa"],
+    images: [
+      "https://images.unsplash.com/photo-1631049307264-da0ec9d70304?w=800&q=80",
+      "https://images.unsplash.com/photo-1618773928121-c32242e63f39?w=800&q=80",
+      "https://images.unsplash.com/photo-1601565415267-724db0e12e68?w=800&q=80",
+    ],
+    rating: 4.9, reviews: 203,
+    badge: "Romance",
+  },
+];
+
+export const amenities = [
+  { id: 1, name: "Infinity Pool", icon: "Waves", desc: "Temperature-controlled rooftop infinity pool open daily 6 AM–10 PM with panoramic city views.", image: "https://images.unsplash.com/photo-1571896349842-33c89424de2d?w=600&q=80" },
+  { id: 2, name: "Serene Spa", icon: "Sparkles", desc: "Award-winning full-service spa offering Ayurvedic treatments, hot-stone massages, and rejuvenating facials.", image: "https://images.unsplash.com/photo-1540555700478-4be289fbecef?w=600&q=80" },
+  { id: 3, name: "Fine Dining", icon: "UtensilsCrossed", desc: "The Mahogany Restaurant serves contemporary Indian cuisine and international delicacies in an intimate setting.", image: "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=600&q=80" },
+  { id: 4, name: "Fitness Center", icon: "Dumbbell", desc: "State-of-the-art gym open 24/7, equipped with Technogym equipment, personal trainers, and yoga studio.", image: "https://images.unsplash.com/photo-1534438327276-14e5300c3a48?w=600&q=80" },
+  { id: 5, name: "Business Lounge", icon: "Briefcase", desc: "Executive lounge with private meeting rooms, high-speed fibre, boardrooms, and dedicated concierge.", image: "https://images.unsplash.com/photo-1497366216548-37526070297c?w=600&q=80" },
+  { id: 6, name: "Rooftop Bar", icon: "Wine", desc: "Sky Bar on the 14th floor – craft cocktails, premium whiskeys, and live music every Friday & Saturday.", image: "https://images.unsplash.com/photo-1572116469696-31de0f17cc34?w=600&q=80" },
+  { id: 7, name: "Kids Club", icon: "Star", desc: "Supervised children's activities, indoor play area, and educational games for ages 3–12.", image: "https://images.unsplash.com/photo-1527525443983-6e60c75fff46?w=600&q=80" },
+  { id: 8, name: "Valet Parking", icon: "Car", desc: "Complimentary 24-hour valet parking with covered spaces, EV charging stations, and car detailing services.", image: "https://images.unsplash.com/photo-1506521781263-d8422e82f27a?w=600&q=80" },
+];
+
+export const testimonials = [
+  { id: 1, name: "Arjun Mehta", location: "Mumbai", rating: 5, date: "August 2026", avatar: "AM", color: "bg-blue-500", text: "Absolutely breathtaking stay! The Grand Suite was beyond expectations — the butler service, the jacuzzi, the views. I've stayed at the Taj and Oberoi, and LodgeFlow rivals them in every way. Our anniversary trip became completely magical. 10/10." },
+  { id: 2, name: "Pooja Iyer", location: "Bengaluru", rating: 5, date: "July 2026", avatar: "PI", color: "bg-rose-500", text: "The Honeymoon Suite was a dream come true! Rose petals everywhere, champagne waiting for us, and the heart-shaped jacuzzi was incredible. The staff remembered our names from day one and made us feel like royalty. Definitely coming back for our 1st anniversary." },
+  { id: 3, name: "Raghav Nair", location: "Chennai", rating: 5, date: "August 2026", avatar: "RN", color: "bg-violet-500", text: "Brought my family for a 5-night vacation. The Presidential Suite was epic — the kids loved the home theatre and the private terrace. The dining at Mahogany Restaurant was world-class. The spa was a highlight for my wife. Truly a 5-star experience throughout." },
+  { id: 4, name: "Sneha Bhatia", location: "Delhi", rating: 5, date: "June 2026", avatar: "SB", color: "bg-emerald-500", text: "LodgeFlow set a new benchmark for luxury hospitality in Pune. I stayed for a business conference in the Executive King Room — the Executive Lounge was superb, internet was lightning-fast, and the staff anticipated every need before I had to ask. Immaculate rooms, stellar service." },
+  { id: 5, name: "Kiran Desai", location: "Ahmedabad", rating: 5, date: "July 2026", avatar: "KD", color: "bg-amber-500", text: "The Garden Pool Villa was pure paradise! Woke up every morning to the sound of birds in our private garden, had breakfast by our plunge pool, and the evenings were magical with candle-lit outdoor dining. LodgeFlow redefined luxury for me. Cannot recommend enough!" },
+  { id: 6, name: "Aditya Kulkarni", location: "Pune", rating: 4, date: "August 2026", avatar: "AK", color: "bg-cyan-500", text: "Being a Pune local, I was skeptical, but LodgeFlow truly delivered an international-grade experience. Celebrated my 50th birthday in the Sky Bar — the craft cocktails and live music were outstanding. The entire team was warm, professional, and went above and beyond." },
+];
+
+export const gallery = [
+  { id: 1, src: "https://images.unsplash.com/photo-1566073771259-6a8506099945?w=700&q=80", category: "Exterior", title: "Hotel Facade" },
+  { id: 2, src: "https://images.unsplash.com/photo-1582719478250-c89cae4dc85b?w=700&q=80", category: "Rooms", title: "Grand Suite" },
+  { id: 3, src: "https://images.unsplash.com/photo-1571896349842-33c89424de2d?w=700&q=80", category: "Pool", title: "Infinity Pool" },
+  { id: 4, src: "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=700&q=80", category: "Dining", title: "Mahogany Restaurant" },
+  { id: 5, src: "https://images.unsplash.com/photo-1540555700478-4be289fbecef?w=700&q=80", category: "Spa", title: "Serene Spa" },
+  { id: 6, src: "https://images.unsplash.com/photo-1578683010236-d716f9a3f461?w=700&q=80", category: "Rooms", title: "Presidential Suite" },
+  { id: 7, src: "https://images.unsplash.com/photo-1572116469696-31de0f17cc34?w=700&q=80", category: "Bar", title: "Sky Bar" },
+  { id: 8, src: "https://images.unsplash.com/photo-1584132967334-10e028bd69f7?w=700&q=80", category: "Villa", title: "Garden Villa" },
+  { id: 9, src: "https://images.unsplash.com/photo-1534438327276-14e5300c3a48?w=700&q=80", category: "Fitness", title: "Fitness Center" },
+  { id: 10, src: "https://images.unsplash.com/photo-1507652313519-d4e9174996dd?w=700&q=80", category: "Rooms", title: "Sky Penthouse" },
+  { id: 11, src: "https://images.unsplash.com/photo-1497366216548-37526070297c?w=700&q=80", category: "Business", title: "Executive Lounge" },
+  { id: 12, src: "https://images.unsplash.com/photo-1548871813-2b823f65bcad?w=700&q=80", category: "Pool", title: "Private Pool" },
+];
+
+export const offers = [
+  { id: 1, title: "Honeymoon Package", discount: "25% OFF", validTill: "31 Dec 2026", desc: "Celebrate love with roses, champagne, couple spa & private dining. Book the Honeymoon Suite for minimum 2 nights.", code: "LOVE25", image: "https://images.unsplash.com/photo-1601565415267-724db0e12e68?w=600&q=80", color: "from-rose-600 to-pink-500" },
+  { id: 2, title: "Early Bird Special", discount: "30% OFF", validTill: "Book 60 days ahead", desc: "Plan ahead and save big. Book any room 60 days in advance and enjoy 30% off our best available rate.", code: "EARLY30", image: "https://images.unsplash.com/photo-1566073771259-6a8506099945?w=600&q=80", color: "from-gold-700 to-gold-500" },
+  { id: 3, title: "Weekend Getaway", discount: "15% OFF", validTill: "Every Weekend", desc: "Escape the city every weekend. Includes breakfast for 2, late checkout, and complimentary airport pickup.", code: "WKND15", image: "https://images.unsplash.com/photo-1571896349842-33c89424de2d?w=600&q=80", color: "from-blue-700 to-cyan-500" },
+  { id: 4, title: "Festive Diwali Stay", discount: "20% OFF", validTill: "Oct – Nov 2026", desc: "Celebrate Diwali in style. Includes festive dinner, cultural evening, and gift hamper for every guest.", code: "DIWALI20", image: "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=600&q=80", color: "from-amber-700 to-yellow-500" },
+];
+
+export const faqs = [
+  { q: "What are your check-in and check-out times?", a: "Check-in is from 2:00 PM and check-out is by 12:00 PM noon. Early check-in and late check-out are available on request, subject to availability (additional charges may apply)." },
+  { q: "Is breakfast included in the room rate?", a: "Breakfast is included in select packages such as the Weekend Getaway and Honeymoon Package. Otherwise, our award-winning breakfast buffet is available at ₹1,500 per person at The Mahogany Restaurant." },
+  { q: "Do you offer airport transfers?", a: "Yes, we offer 24-hour luxury airport transfers to/from Pune International Airport. Please book in advance via our concierge. Presidential Suite and Sky Penthouse guests receive complimentary transfers." },
+  { q: "Is there a cancellation policy?", a: "Cancellations made 72+ hours before arrival are fully refunded. Cancellations within 72 hours will incur a one-night charge. Non-refundable rates (Early Bird) cannot be cancelled." },
+  { q: "Are pets allowed at LodgeFlow Grand Hotel?", a: "We are a pet-friendly property for select room categories (Garden Villa, Presidential Suite). A refundable pet deposit of ₹5,000 is required. Please inform us at booking." },
+  { q: "What dining options are available?", a: "We offer The Mahogany Restaurant (all-day dining), Sky Bar (cocktails & live music), The Poolside Café (light bites), and Room Service available 24 hours." },
+];
+
+export const team = [
+  { id: 1, name: "Rajan Kapoor", title: "General Manager", exp: "22 years", image: "https://images.unsplash.com/photo-1560250097-0b93528c311a?w=300&q=80" },
+  { id: 2, name: "Priya Menon", title: "Head of Hospitality", exp: "18 years", image: "https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?w=300&q=80" },
+  { id: 3, name: "Chef Arjun Bose", title: "Executive Chef", exp: "20 years", image: "https://images.unsplash.com/photo-1577219491135-ce391730fb2c?w=300&q=80" },
+  { id: 4, name: "Ananya Sharma", title: "Spa Director", exp: "12 years", image: "https://images.unsplash.com/photo-1580489944761-15a19d654956?w=300&q=80" },
+];
+
+export const stats = [
+  { label: "Years of Excellence", value: "15+" },
+  { label: "Luxury Rooms & Suites", value: "120" },
+  { label: "Happy Guests", value: "50,000+" },
+  { label: "Awards Won", value: "28" },
+];
